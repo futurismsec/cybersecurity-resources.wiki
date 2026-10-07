@@ -1,4 +1,4 @@
-# Red Team Assessments for Ransomware Readiness: Testing Detection, Containment and Recovery Before Attackers Do
+# # Red Team Assessments for Ransomware Readiness: Testing Detection, Containment and Recovery Before Attackers Do
 <img width="800" height="608" alt="Real attackers insta" src="https://github.com/user-attachments/assets/bee49fb1-aa9c-4e69-8dba-08106ca93a73" />
 
 Ransomware remains one of the most disruptive threats facing enterprises. Most organizations have invested in endpoint protection, backups, monitoring and incident response plans, but investment alone does not show whether those controls work together under pressure. The only reliable way to find out is to test them against realistic adversary behavior.
